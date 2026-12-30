@@ -1,0 +1,82 @@
+{
+ "snake": {
+  "name": "虎尾蘭",
+  "water": 1
+ },
+ "pothos": {
+  "name": "黃金葛",
+  "water": 3
+ },
+ "monstera": {
+  "name": "龜背芋",
+  "water": 3
+ },
+ "peace_lily": {
+  "name": "白鶴芋",
+  "water": 4
+ },
+ "succulent": {
+  "name": "多肉植物(綜合)",
+  "water": 1
+ },
+ "mint": {
+  "name": "薄荷",
+  "water": 4
+ },
+ "fern": {
+  "name": "波士頓腎蕨",
+  "water": 4
+ },
+ "aglaonema": {
+  "name": "粗肋草",
+  "water": 2
+ },
+ "ivy": {
+  "name": "常春藤",
+  "water": 3
+ },
+ "aloe": {
+  "name": "蘆薈",
+  "water": 1
+ },
+ "rose": {
+  "name": "迷你玫瑰",
+  "water": 3
+ },
+ "sunflower": {
+  "name": "向日葵",
+  "water": 2
+ },
+ "geranium": {
+  "name": "天竺葵",
+  "water": 2
+ },
+ "petunia": {
+  "name": "矮牽牛",
+  "water": 3
+ },
+ "vinca": {
+  "name": "長春花",
+  "water": 2
+ },
+ "zz": {
+  "name": "金錢樹（ZZ）",
+  "water": 1
+ },
+ "peperomia": {
+  "name": "圓葉椒草",
+  "water": 2
+ },
+ "torenia": {
+  "name": "蝴蝶草（夏堇）",
+  "water": 3
+ },
+ "maranta": {
+  "name": "竹芋（Maranta）",
+  "water": 4
+ },
+ "cactus": {
+  "name": "仙人球",
+  "water": 1
+ }
+}
